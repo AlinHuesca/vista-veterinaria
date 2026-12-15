@@ -1,0 +1,36 @@
+<div class="card">
+    <div class="card-heades">
+        <h5 class="text-center">Veterinarias</h5>
+    </div>
+    <div class="card-body">
+        <table class="table text-center table-sm">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Nombre</th>
+                    <th>Direccion</th>
+                    <th>Telefono</th>
+                    <th>Editar</th>
+                    <th>Eliminar</th>
+                    <th>Detalles</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (v of veterinaria; track v.idVeterinaria) {
+                    <tr>
+                        <th>{{v.idVeterinaria}}</th>
+                        <th>{{v.nombre}}</th>
+                        <th>{{v.direccion}}</th>
+                        <th>{{v.telefono}}</th>
+                        <th><button type="button" class="btn-outline theme-warning btn-sm" (click)="editar(v)">Editar</button></th>
+                        <th><button type="button" class="btn-outline theme-danger btn-sm" (click)="eliminar(v)">Eliminar</button></th>
+                        <th><button type="button" class="btn-outline theme-primary btn-sm" >Detalles</button></th>
+
+                    </tr>
+                }
+            </tbody>
+
+        </table>
+    </div>
+
+</div>

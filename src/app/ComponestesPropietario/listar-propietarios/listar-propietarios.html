@@ -1,0 +1,37 @@
+<div class="card">
+    <div class="card-heades">
+        <h5 class="text-center">Propietarios</h5>
+    </div>
+    <div class="card-body">
+        <table class="table text-center table-sm">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Nombre Propietario</th>
+                    <th>Direccion</th>
+                    <th>Contacto</th>
+                    <th>Editar</th>
+                    <th>Eliminar</th>
+                    <th>Detalles</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (p of propietario; track p.idPropietario) {
+                    <tr>
+                        <th>{{p.idPropietario}}</th>
+                        <th>{{p.nombrePropietario}}</th>
+                        <th>{{p.direccion}}</th>
+                        <th>{{p.contacto}}</th>
+                        <th><button type="button" class="btn-outline theme-warning btn-sm" (click)="editar(p)">Editar</button></th>
+                        <th><button type="button" class="btn-outline theme-danger btn-sm" (click)="eliminar(p)">Eliminar</button></th>
+                        <th><button type="button" class="btn-outline theme-primary btn-sm" >Detalles</button></th>
+
+                    </tr>
+                }
+            </tbody>
+
+        </table>
+    </div>
+
+</div>
+

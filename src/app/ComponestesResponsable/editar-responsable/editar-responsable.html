@@ -1,0 +1,45 @@
+<div class="card mx-auto my-4" style="max-width: 750px; width: 95%;">
+    <div class="card-body">
+        <h3>Nuevo Registro (Responsables-Veterinarios)</h3>
+
+        <div class="mb-3">
+            <form class="row g-3">
+                <div class="col-md-6">
+                    <label for="inputEmail1" class="form-label">Id Responsable</label>
+                    <input type="text" class="form-control" id="idResponsable" name="idResponsable" [(ngModel)]="responsable.idResponsable" disabled>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="inputEmail1" class="form-label">Nombre Responsable</label>
+                    <input type="text" class="form-control" id="nombreResponsable" name="nombreResponsable" [(ngModel)]="responsable.nombreResponsable">
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress" class="form-label">Contacto</label>
+                    <input type="text" class="form-control" id="direccion" name="direccion" placeholder="1234 Main St" [(ngModel)]="responsable.contacto">
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Veterinarias</label>
+                    <select type="text" class="form-control" id="idVeterinaria" name="idVeterinaria" [(ngModel)]="responsable.idVeterinaria">
+                        <option>
+                            Seleciona una veterinaria
+                        </option>
+                        @for(v of veterinarias; track v.idVeterinaria){
+                            <option [ngValue]="v.idVeterinaria">
+                               {{v.idVeterinaria}} - {{v.nombre}}
+                            </option>
+                        }
+                    </select>
+                </div>
+
+                <div class="col-12">
+                    <button type="submit" class="btn-solid theme-primary" (click)="editar()" >
+                        Editar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+

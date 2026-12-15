@@ -1,0 +1,37 @@
+<div class="card">
+    <div class="card-heades">
+        <h5 class="text-center">Responsables(Veterinarios)</h5>
+    </div>
+    <div class="card-body">
+        <table class="table text-center table-sm">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Nombre</th>
+                    <th>Contacto</th>
+                     <th>Veterinaria</th>
+                    <th>Editar</th>
+                    <th>Eliminar</th>
+                    <th>Detalles</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (r of responsable; track r.idResponsable) {
+                    <tr>
+                        <th>{{r.idResponsable}}</th>
+                        <th>{{r.nombreResponsable}}</th>
+                        <th>{{r.contacto}}</th>
+                        <th>{{r.idVeterinaria}}</th>
+                        <th><button type="button" class="btn-outline theme-warning btn-sm" (click)="editar(r)">Editar</button></th>
+                        <th><button type="button" class="btn-outline theme-danger btn-sm" (click)="eliminar(r)">Eliminar</button></th>
+                        <th><button type="button" class="btn-outline theme-primary btn-sm" >Detalles</button></th>
+
+                    </tr>
+                }
+            </tbody>
+
+        </table>
+    </div>
+
+</div>
+

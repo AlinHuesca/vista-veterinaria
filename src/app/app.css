@@ -1,0 +1,23 @@
+.encabezado {
+  background-color: #4f74ac;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  width: 100%;
+}
+
+.encabezado h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.encabezado p {
+  margin: 5px 0 0;
+  font-size: 16px;
+}
+
+.navbar {
+  background-color: #0a0a0c;
+  padding: 15px;
+}

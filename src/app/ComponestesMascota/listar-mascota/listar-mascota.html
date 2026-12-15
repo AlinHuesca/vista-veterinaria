@@ -1,0 +1,44 @@
+<div class="card">
+    <div class="card-heades">
+        <h5 class="text-center">Mascotas</h5>
+    </div>
+    <div class="card-body">
+        <table class="table text-center table-sm">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Nombre Mascota</th>
+                    <th>Raza</th>
+                    <th>Edad</th>
+                    <th>Razon de visita</th>
+                    <th>Responsable</th>
+                    <th>Propietario</th>
+                    <th>Editar</th>
+                    <th>Eliminar</th>
+                    <th>Detalles</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (m of mascota; track m.idMascota) {
+                    <tr>
+                        <th>{{m.idMascota}}</th>
+                        <th>{{m.nombreMascota}}</th>
+                        <th>{{m.raza}}</th>
+                        <th>{{m.edad}}</th>
+                        <th>{{m.razonVisita}}</th>
+                        <th>{{m.idResponsable}}</th>
+                        <th>{{m.idPropietario}}</th>
+                        <th><button type="button" class="btn-outline theme-warning btn-sm" (click)="editar(m)">Editar</button></th>
+                        <th><button type="button" class="btn-outline theme-danger btn-sm" (click)="eliminar(m)">Eliminar</button></th>
+                        <th><button type="button" class="btn-outline theme-primary btn-sm" >Detalles</button></th>
+
+                    </tr>
+                }
+            </tbody>
+
+        </table>
+    </div>
+
+</div>
+
+

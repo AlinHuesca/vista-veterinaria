@@ -1,0 +1,70 @@
+<div class="card mx-auto my-4" style="max-width: 750px; width: 95%;">
+    <div class="card-body">
+        <h3>Editar (Mascota)</h3>
+
+        <div class="mb-3">
+            <form class="row g-3">
+                <div class="col-md-6">
+                    <label for="inputEmail1" class="form-label">Id Mascota</label>
+                    <input type="text" class="form-control" id="idMascota" name="idMascota" [(ngModel)]="mascota.idMascota" disabled>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="inputEmail1" class="form-label">Nombre mascota</label>
+                    <input type="text" class="form-control" id="nombreMascota" name="nombreMascota" [(ngModel)]="mascota.nombreMascota">
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress" class="form-label">Raza</label>
+                    <input type="text" class="form-control" id="raza" name="raza" placeholder="1234 Main St" [(ngModel)]="mascota.raza">
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Edad</label>
+                    <input type="text" class="form-control" id="edad" name="edad" [(ngModel)]="mascota.edad" >
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Visita</label>
+                    <input type="text" class="form-control" id="razonVisita" name="razonVisita" [(ngModel)]="mascota.razonVisita">
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Responsable</label>
+                    <select type="text" class="form-control" id="idResponsable" name="idResponsable" [(ngModel)]="mascota.idResponsable">
+                        <option>
+                            Seleciona al responsable
+                        </option>
+                        @for (r of responsables; track r.idResponsable) {
+                            <option [ngValue]="r.idResponsable">
+                                {{r.idResponsable}} - {{r.nombreResponsable}}
+                            </option>
+                        }
+                    </select>
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Propietario</label>
+                    <select type="text" class="form-control" id="idPropietario" name="idPropietario" [(ngModel)]="mascota.idPropietario">
+                        <option>
+                            Selecciona al propietario
+                        </option>
+                        @for (p of propietarios; track p.idPropietario) {
+                            <option [ngValue]="p.idPropietario">
+                                {{p.idPropietario}} - {{p.nombrePropietario}}
+                            </option>
+                        }
+                    </select>
+                </div>
+
+                <div class="col-12">
+                    <button type="submit" class="btn-solid theme-primary" (click)="editar()" >
+                        Editar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+

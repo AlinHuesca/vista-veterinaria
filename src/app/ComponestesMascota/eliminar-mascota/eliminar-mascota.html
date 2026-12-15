@@ -1,0 +1,50 @@
+<div class="card mx-auto my-4" style="max-width: 750px; width: 95%;">
+    <div class="card-body">
+        <h3>Eliminar (Mascota)</h3>
+
+        <div class="mb-3">
+            <form class="row g-3">
+                <div class="col-md-6">
+                    <label for="inputEmail1" class="form-label">Id Mascota</label>
+                    <input type="text" class="form-control" id="idMascota" name="idMascota" [(ngModel)]="mascota.idMascota" disabled>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="inputEmail1" class="form-label">Nombre mascota</label>
+                    <input type="text" class="form-control" id="nombreMascota" name="nombreMascota" [(ngModel)]="mascota.nombreMascota" disabled>
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress" class="form-label">Raza</label>
+                    <input type="text" class="form-control" id="raza" name="raza" placeholder="1234 Main St" [(ngModel)]="mascota.raza" disabled>
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Edad</label>
+                    <input type="text" class="form-control" id="edad" name="edad" [(ngModel)]="mascota.edad" disabled>
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Visita</label>
+                    <input type="text" class="form-control" id="razonVisita" name="razonVisita" [(ngModel)]="mascota.razonVisita" disabled>
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Responsable</label>
+                    <input type="text" class="form-control" id="idResponsable" name="idResponsable" [(ngModel)]="mascota.idResponsable" disabled>
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Propietario</label>
+                    <input type="text" class="form-control" id="idPropietario" name="idPropietario" [(ngModel)]="mascota.idPropietario" disabled>
+                </div>
+
+                <div class="col-12">
+                    <button type="submit" class="btn-solid theme-primary" (click)="eliminar()" >
+                        Eliminar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

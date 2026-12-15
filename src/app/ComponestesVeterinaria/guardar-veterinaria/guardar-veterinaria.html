@@ -1,0 +1,35 @@
+<div class="card mx-auto my-4" style="max-width: 750px; width: 95%;">
+    <div class="card-body">
+        <h3>Nuevo Registro (Veterinaria)</h3>
+
+        <div class="mb-3">
+            <form class="row g-3">
+                <div class="col-md-6">
+                    <label for="inputEmail1" class="form-label">Id Veterinaria</label>
+                    <input type="text" class="form-control" id="idVeterinaria" name="idVeterinaria" [(ngModel)]="veterinaria.idVeterinaria">
+                </div>
+
+                <div class="col-md-6">
+                    <label for="inputEmail1" class="form-label">Nombre veterinaria</label>
+                    <input type="text" class="form-control" id="nombre" name="nombre" [(ngModel)]="veterinaria.nombre">
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress" class="form-label">Direccion</label>
+                    <input type="text" class="form-control" id="direccion" name="direccion" placeholder="1234 Main St" [(ngModel)]="veterinaria.direccion">
+                </div>
+
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Telefono</label>
+                    <input type="text" class="form-control" id="telefono" name="telefono" [(ngModel)]="veterinaria.telefono">
+                </div>
+
+                <div class="col-12">
+                    <button type="submit" class="btn-solid theme-primary" (click)="guardar()" >
+                        Guardar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

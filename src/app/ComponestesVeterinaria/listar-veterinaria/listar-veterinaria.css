@@ -1,0 +1,26 @@
+.dialog-empleado {
+    border: none;
+    border-radius: 12px;
+    padding: 25px;
+    width: 450px;
+    max-width: 90%;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.dialog-empleado::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.dialog-empleado h2 {
+    text-align: center;
+    color: #333;
+}
+
+.dialog-empleado p {
+    margin: 12px 0;
+}
+
+.card {
+    width: 75%;
+    margin: 20px auto;
+}
